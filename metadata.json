@@ -1,0 +1,6 @@
+{
+  "name": "My Privat",
+  "description": "Aplikasi web manajemen les privat untuk jadwal harian, absensi siklus pertemuan, tagihan cicilan, dan pengingat WhatsApp otomatis via Fonnte.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
